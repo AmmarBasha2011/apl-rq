@@ -1,0 +1,20 @@
+{
+  "name": "rq",
+  "package": "rq",
+  "version": "1.0.0",
+  "title": "مكتبة rq — طوابير Redis للغة APL",
+  "description": "طوابير Redis. كلمات عربية للغة APL تلف حزمة rq.",
+  "entry": "rq_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rq"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rq"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rq"
+}
